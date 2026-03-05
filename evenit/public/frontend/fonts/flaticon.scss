@@ -1,0 +1,361 @@
+$flaticon-font: "flaticon";
+
+@font-face {
+    font-family: $flaticon-font;
+    src: url("./flaticon.ttf?ad9a54ae51fc0858013b365f391d7322") format("truetype"),
+url("./flaticon.woff?ad9a54ae51fc0858013b365f391d7322") format("woff"),
+url("./flaticon.woff2?ad9a54ae51fc0858013b365f391d7322") format("woff2"),
+url("./flaticon.eot?ad9a54ae51fc0858013b365f391d7322#iefix") format("embedded-opentype"),
+url("./flaticon.svg?ad9a54ae51fc0858013b365f391d7322#flaticon") format("svg");
+}
+
+i[class^="flaticon-"]:before, i[class*=" flaticon-"]:before {
+    font-family: flaticon !important;
+    font-style: normal;
+    font-weight: normal !important;
+    font-variant: normal;
+    text-transform: none;
+    line-height: 1;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+$flaticon-map: (
+    "back": "\f101",
+    "next": "\f102",
+    "conveyor": "\f103",
+    "coal": "\f104",
+    "cosmetic": "\f105",
+    "chemicals": "\f106",
+    "screwdriver": "\f107",
+    "pipe": "\f108",
+    "warehouse": "\f109",
+    "welder": "\f10a",
+    "refinery": "\f10b",
+    "drilling-rig": "\f10c",
+    "gear": "\f10d",
+    "package": "\f10e",
+    "windmill": "\f10f",
+    "industry": "\f110",
+    "hook": "\f111",
+    "meter": "\f112",
+    "tank": "\f113",
+    "security-helmet": "\f114",
+    "factory": "\f115",
+    "packages": "\f116",
+    "wrench": "\f117",
+    "food-industry": "\f118",
+    "waste-water": "\f119",
+    "power-plant": "\f11a",
+    "plug": "\f11b",
+    "truck": "\f11c",
+    "food-industry-1": "\f11d",
+    "forklift": "\f11e",
+    "construction-worker": "\f11f",
+    "vest": "\f120",
+    "control-panel": "\f121",
+    "cargo-ship": "\f122",
+    "battery": "\f123",
+    "gas-mask": "\f124",
+    "barrel": "\f125",
+    "construction-worker-1": "\f126",
+    "battery-1": "\f127",
+    "industry-1": "\f128",
+    "valve": "\f129",
+    "gloves": "\f12a",
+    "saw": "\f12b",
+    "scissor-lift": "\f12c",
+    "oil-tank": "\f12d",
+    "oil-pump": "\f12e",
+    "factory-1": "\f12f",
+    "container": "\f130",
+    "oil-industry": "\f131",
+    "packages-1": "\f132",
+    "plan": "\f133",
+    "factory-2": "\f134",
+    "loupe": "\f135",
+    "shopping-cart": "\f136",
+    "conveyor-1": "\f137",
+    "factory-3": "\f138",
+    "engineer": "\f139",
+    "valve-1": "\f13a",
+    "barrel-1": "\f13b",
+    "eolic-energy": "\f13c",
+    "helmet": "\f13d",
+    "professional": "\f13e",
+    "forklift-1": "\f13f",
+    "solar-panel": "\f140",
+    "fuel-truck": "\f141",
+    "battery-2": "\f142",
+    "tick": "\f143",
+    "conversation": "\f144",
+    "call": "\f145",
+    "helmet-1": "\f146",
+    "location": "\f147",
+    "send": "\f148",
+    "telephone": "\f149",
+    "world": "\f14a",
+    "time-call": "\f14b",
+    "chat": "\f14c",
+    "email": "\f14d",
+    "mailbox": "\f14e",
+    "guarantee": "\f14f",
+    "plus": "\f150",
+    "medal": "\f151",
+    "certificate": "\f152",
+    "winner": "\f153",
+    "trophy": "\f154",
+);
+
+.flaticon-back:before {
+    content: map-get($flaticon-map, "back");
+}
+.flaticon-next:before {
+    content: map-get($flaticon-map, "next");
+}
+.flaticon-conveyor:before {
+    content: map-get($flaticon-map, "conveyor");
+}
+.flaticon-coal:before {
+    content: map-get($flaticon-map, "coal");
+}
+.flaticon-cosmetic:before {
+    content: map-get($flaticon-map, "cosmetic");
+}
+.flaticon-chemicals:before {
+    content: map-get($flaticon-map, "chemicals");
+}
+.flaticon-screwdriver:before {
+    content: map-get($flaticon-map, "screwdriver");
+}
+.flaticon-pipe:before {
+    content: map-get($flaticon-map, "pipe");
+}
+.flaticon-warehouse:before {
+    content: map-get($flaticon-map, "warehouse");
+}
+.flaticon-welder:before {
+    content: map-get($flaticon-map, "welder");
+}
+.flaticon-refinery:before {
+    content: map-get($flaticon-map, "refinery");
+}
+.flaticon-drilling-rig:before {
+    content: map-get($flaticon-map, "drilling-rig");
+}
+.flaticon-gear:before {
+    content: map-get($flaticon-map, "gear");
+}
+.flaticon-package:before {
+    content: map-get($flaticon-map, "package");
+}
+.flaticon-windmill:before {
+    content: map-get($flaticon-map, "windmill");
+}
+.flaticon-industry:before {
+    content: map-get($flaticon-map, "industry");
+}
+.flaticon-hook:before {
+    content: map-get($flaticon-map, "hook");
+}
+.flaticon-meter:before {
+    content: map-get($flaticon-map, "meter");
+}
+.flaticon-tank:before {
+    content: map-get($flaticon-map, "tank");
+}
+.flaticon-security-helmet:before {
+    content: map-get($flaticon-map, "security-helmet");
+}
+.flaticon-factory:before {
+    content: map-get($flaticon-map, "factory");
+}
+.flaticon-packages:before {
+    content: map-get($flaticon-map, "packages");
+}
+.flaticon-wrench:before {
+    content: map-get($flaticon-map, "wrench");
+}
+.flaticon-food-industry:before {
+    content: map-get($flaticon-map, "food-industry");
+}
+.flaticon-waste-water:before {
+    content: map-get($flaticon-map, "waste-water");
+}
+.flaticon-power-plant:before {
+    content: map-get($flaticon-map, "power-plant");
+}
+.flaticon-plug:before {
+    content: map-get($flaticon-map, "plug");
+}
+.flaticon-truck:before {
+    content: map-get($flaticon-map, "truck");
+}
+.flaticon-food-industry-1:before {
+    content: map-get($flaticon-map, "food-industry-1");
+}
+.flaticon-forklift:before {
+    content: map-get($flaticon-map, "forklift");
+}
+.flaticon-construction-worker:before {
+    content: map-get($flaticon-map, "construction-worker");
+}
+.flaticon-vest:before {
+    content: map-get($flaticon-map, "vest");
+}
+.flaticon-control-panel:before {
+    content: map-get($flaticon-map, "control-panel");
+}
+.flaticon-cargo-ship:before {
+    content: map-get($flaticon-map, "cargo-ship");
+}
+.flaticon-battery:before {
+    content: map-get($flaticon-map, "battery");
+}
+.flaticon-gas-mask:before {
+    content: map-get($flaticon-map, "gas-mask");
+}
+.flaticon-barrel:before {
+    content: map-get($flaticon-map, "barrel");
+}
+.flaticon-construction-worker-1:before {
+    content: map-get($flaticon-map, "construction-worker-1");
+}
+.flaticon-battery-1:before {
+    content: map-get($flaticon-map, "battery-1");
+}
+.flaticon-industry-1:before {
+    content: map-get($flaticon-map, "industry-1");
+}
+.flaticon-valve:before {
+    content: map-get($flaticon-map, "valve");
+}
+.flaticon-gloves:before {
+    content: map-get($flaticon-map, "gloves");
+}
+.flaticon-saw:before {
+    content: map-get($flaticon-map, "saw");
+}
+.flaticon-scissor-lift:before {
+    content: map-get($flaticon-map, "scissor-lift");
+}
+.flaticon-oil-tank:before {
+    content: map-get($flaticon-map, "oil-tank");
+}
+.flaticon-oil-pump:before {
+    content: map-get($flaticon-map, "oil-pump");
+}
+.flaticon-factory-1:before {
+    content: map-get($flaticon-map, "factory-1");
+}
+.flaticon-container:before {
+    content: map-get($flaticon-map, "container");
+}
+.flaticon-oil-industry:before {
+    content: map-get($flaticon-map, "oil-industry");
+}
+.flaticon-packages-1:before {
+    content: map-get($flaticon-map, "packages-1");
+}
+.flaticon-plan:before {
+    content: map-get($flaticon-map, "plan");
+}
+.flaticon-factory-2:before {
+    content: map-get($flaticon-map, "factory-2");
+}
+.flaticon-loupe:before {
+    content: map-get($flaticon-map, "loupe");
+}
+.flaticon-shopping-cart:before {
+    content: map-get($flaticon-map, "shopping-cart");
+}
+.flaticon-conveyor-1:before {
+    content: map-get($flaticon-map, "conveyor-1");
+}
+.flaticon-factory-3:before {
+    content: map-get($flaticon-map, "factory-3");
+}
+.flaticon-engineer:before {
+    content: map-get($flaticon-map, "engineer");
+}
+.flaticon-valve-1:before {
+    content: map-get($flaticon-map, "valve-1");
+}
+.flaticon-barrel-1:before {
+    content: map-get($flaticon-map, "barrel-1");
+}
+.flaticon-eolic-energy:before {
+    content: map-get($flaticon-map, "eolic-energy");
+}
+.flaticon-helmet:before {
+    content: map-get($flaticon-map, "helmet");
+}
+.flaticon-professional:before {
+    content: map-get($flaticon-map, "professional");
+}
+.flaticon-forklift-1:before {
+    content: map-get($flaticon-map, "forklift-1");
+}
+.flaticon-solar-panel:before {
+    content: map-get($flaticon-map, "solar-panel");
+}
+.flaticon-fuel-truck:before {
+    content: map-get($flaticon-map, "fuel-truck");
+}
+.flaticon-battery-2:before {
+    content: map-get($flaticon-map, "battery-2");
+}
+.flaticon-tick:before {
+    content: map-get($flaticon-map, "tick");
+}
+.flaticon-conversation:before {
+    content: map-get($flaticon-map, "conversation");
+}
+.flaticon-call:before {
+    content: map-get($flaticon-map, "call");
+}
+.flaticon-helmet-1:before {
+    content: map-get($flaticon-map, "helmet-1");
+}
+.flaticon-location:before {
+    content: map-get($flaticon-map, "location");
+}
+.flaticon-send:before {
+    content: map-get($flaticon-map, "send");
+}
+.flaticon-telephone:before {
+    content: map-get($flaticon-map, "telephone");
+}
+.flaticon-world:before {
+    content: map-get($flaticon-map, "world");
+}
+.flaticon-time-call:before {
+    content: map-get($flaticon-map, "time-call");
+}
+.flaticon-chat:before {
+    content: map-get($flaticon-map, "chat");
+}
+.flaticon-email:before {
+    content: map-get($flaticon-map, "email");
+}
+.flaticon-mailbox:before {
+    content: map-get($flaticon-map, "mailbox");
+}
+.flaticon-guarantee:before {
+    content: map-get($flaticon-map, "guarantee");
+}
+.flaticon-plus:before {
+    content: map-get($flaticon-map, "plus");
+}
+.flaticon-medal:before {
+    content: map-get($flaticon-map, "medal");
+}
+.flaticon-certificate:before {
+    content: map-get($flaticon-map, "certificate");
+}
+.flaticon-winner:before {
+    content: map-get($flaticon-map, "winner");
+}
+.flaticon-trophy:before {
+    content: map-get($flaticon-map, "trophy");
+}
